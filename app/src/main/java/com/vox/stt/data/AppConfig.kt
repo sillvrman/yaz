@@ -13,11 +13,11 @@ object AppConfig {
      * Optional Telegram channel URL shown in Settings → About when non-blank.
      * Example: "https://t.me/your_channel"
      */
-    const val TELEGRAM_CHANNEL_URL = ""
+    const val TELEGRAM_CHANNEL_URL = "https://t.me/smartainewss"
 
     /**
      * Aptabase App Key (e.g. "A-EU-xxxxxxxx" or "A-US-xxxxxxxx").
      * Leave blank to disable telemetry completely until you create a free project at aptabase.com.
      */
-    const val APTABASE_APP_KEY = ""
+    const val APTABASE_APP_KEY = "A-US-6038916716"
 }
